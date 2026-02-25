@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stxlib"
+version = "1.0.0"
+description = "Sodero Inc. A Python library for making API calls to StellarX from a remote computer."
+readme = "README.md"
+authors = [
+    { name = "Sodero Inc.", email = "admin@sodero.io" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "PyYAML>=6.0",
+    "rich>=13.0.0",
+    "aiohttp>=3.8.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "pyzmq>=25.0.0"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Sodero-labs/stxlib"
